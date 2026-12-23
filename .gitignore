@@ -1,0 +1,5 @@
+# ufw-rule-ndjson (hex-shaper) local ignores
+*.log
+build/
+.env
+data/
