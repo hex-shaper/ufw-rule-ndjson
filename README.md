@@ -1,0 +1,1 @@
+Parses UFW rule lines piped from a clipboard or tmux pane into an NDJSON stream using zero external dependencies.
